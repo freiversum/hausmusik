@@ -165,3 +165,7 @@ Full report with screenshots: `captures/qa-2026-10-13/REPORT.md` (git-ignored).
 - [x] **P2** F-06 Show mute on the room tiles and in the "plays with" list
 - [x] **P2** F-07 Check the group slider: it averages in muted rooms and scales them too (Sonos' own group volume; mute itself stays). Test on the fake household before deciding
 - [x] **P3** F-09 The whole row of the "plays with" list should toggle the checkbox
+
+## GitHub presentation
+
+- [ ] Social preview image with the next update: a screenshot or a designed card of the app, 1280×640 PNG (2:1), under 1 MB, keep text and key content in the centre with ~40 px margin. Keep the source in the repo (`docs/social-preview.png`). Upload by hand under *Settings* | *General* | *Social preview* (there is no API for it). GitHub shows it on topic pages (github.com/topics/…), in Explore, and as the link card on Mastodon, Bluesky and in chats.
